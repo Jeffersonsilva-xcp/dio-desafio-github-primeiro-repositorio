@@ -252,13 +252,12 @@ O principal aprendizado deste projeto é que **alta disponibilidade, backup e re
 
 ## 9. O que aprendi
 
-- [ ] Entendi a função de um datacenter.
-- [ ] Diferenciei região e zona de disponibilidade.
-- [ ] Compreendi a importância da redundância.
-- [ ] Diferenciei alta disponibilidade de recuperação de desastres.
-- [ ] Entendi os conceitos de RPO e RTO.
-- [ ] Desenhei uma arquitetura conceitual para uma empresa.
-- [ ] Identifiquei pontos que precisam ser validados antes de uma implantação real.
+- [X] Diferenciei região e zona de disponibilidade.
+- [X] Compreendi a importância da redundância.
+- [X] Diferenciei alta disponibilidade de recuperação de desastres.
+- [X] Entendi os conceitos de RPO e RTO.
+- [X] Desenhei uma arquitetura conceitual para uma empresa.
+- [X] Identifiquei pontos que precisam ser validados antes de uma implantação real.
 
 > Atualize esta seção conforme concluir cada etapa e registre dúvidas, decisões e resultados dos seus estudos.
 
@@ -275,7 +274,7 @@ Consulte as páginas oficiais para validar disponibilidade regional, funcionalid
 
 ---
 
-**Autor:** [Seu nome]  
+**Autor:** Jefferson Silva
 **Formação:** Estudos em Infraestrutura de TI, Cloud Computing e Cybersecurity  
 **Plataforma de estudos:** DIO  
 **Projeto:** Fundamentos da Infraestrutura Global do Microsoft Azure
